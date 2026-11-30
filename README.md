@@ -183,3 +183,32 @@ Unsupported features
 ## Legal
 
 WireGuard is a registered trademark of Jason A. Donenfeld.
+
+
+## SDK Installation
+
+### Maven
+```xml
+<dependency>
+  <groupId>com.example</groupId>
+  <artifactId>tailscale-rs-sdk</artifactId>
+  <version>1.2.0</version>
+</dependency>
+```
+
+### Gradle (Kotlin)
+```kotlin
+implementation("com.example:tailscale-rs-sdk:1.2.0")
+```
+
+### pip
+```bash
+pip install tailscale-rs-sdk
+```
+
+### npm
+```bash
+npm install @example/repo-sdk
+```
+
+All SDKs are auto-generated from OpenAPI — always in sync.
